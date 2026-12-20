@@ -1,0 +1,13 @@
+Connected K8 with two leaves: n=10, m=30, k=6, average=6, dominating=37, independent=33, gap=4
+Disjoint K6 and K2: n=8, m=16, k=4, average=4, dominating=22, independent=21, gap=1
+
+Exhaustive checks of the infinite family:
+k=4: n=8, m=16, average=4, dominating=22, independent=21, gap=1
+k=5: n=9, m=22, average=44/9, dominating=29, independent=24, gap=5
+k=6: n=10, m=29, average=29/5, dominating=37, independent=27, gap=10
+k=7: n=11, m=37, average=74/11, dominating=46, independent=30, gap=16
+k=8: n=12, m=46, average=23/3, dominating=56, independent=33, gap=23
+k=9: n=13, m=56, average=112/13, dominating=67, independent=36, gap=31
+k=10: n=14, m=67, average=67/7, dominating=79, independent=39, gap=40
+
+All exact subset-enumeration checks passed.
