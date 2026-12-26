@@ -40,6 +40,12 @@ The verifier enumerates every vertex subset of the explicit connected graph and 
 - [verify.py](verify.py): independent subset-enumeration verifier.
 - [results.txt](results.txt): recorded output.
 
+## Case k = 3
+
+The [k3/](k3/README.md) directory resolves the remaining case $k = 3$ (and varying vertex demands $0 \le r(v) \le 3$), proving $D_3(G) \le i(G)$ whenever $\bar d(G) \le 3$ with equality precisely for 3-regular graphs. Combined with the $k \ge 4$ family above, this establishes $k = 3$ as the sharp threshold.
+
+It contains a standalone Lean 4 proof ([TaletskiiDomination.lean](k3/lean/TaletskiiDomination.lean)) and exact standard-library Python verifiers ([verify_k3.py](k3/verify_k3.py), [verify_oracle.py](k3/verify_oracle.py)).
+
 ## Reference
 
 D. S. Taletskii, “On the number of independent and k-dominating sets in graphs with average vertex degree at most k,” *Sbornik: Mathematics* **214**(11), 1627–1650 (2023). The conjecture appears as the Proposition in Section 1, p. 1628.
